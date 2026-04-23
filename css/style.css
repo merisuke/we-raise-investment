@@ -290,7 +290,7 @@ nav { display: flex; align-items: center; gap: 1.6rem; }
 .hero-bg {
   position: absolute;
   inset: 0;
-  background: url('../img/hero-bg.png') center/cover no-repeat;
+  background: url('../img/hero-bg.png') center bottom / cover no-repeat;
   animation: kenburns 24s ease-in-out infinite alternate;
   will-change: transform;
 }
