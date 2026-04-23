@@ -124,6 +124,24 @@ p  { font-size: 1.05rem; }
   color: var(--navy-dark);
   transform: translateY(-2px);
 }
+/* Button group — stacks vertically on mobile */
+.btn-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+@media (max-width: 540px) {
+  .btn-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .btn-group .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
 
 /* ── Header / Nav ── */
 #header {
@@ -661,6 +679,7 @@ nav { display: flex; align-items: center; gap: 1.6rem; }
   letter-spacing: .1em;
   color: var(--gold-dark);
   line-height: 1.5;
+  min-height: 2.2rem; /* keeps list start aligned across all cards */
 }
 .team-profile {
   margin-top: 1rem;
