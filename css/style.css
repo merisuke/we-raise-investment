@@ -282,8 +282,6 @@ nav { display: flex; align-items: center; gap: 1.6rem; }
   position: relative;
   height: 100vh;
   min-height: 700px;
-  display: grid;
-  grid-template-rows: 1fr auto;
   overflow: hidden;
 }
 
@@ -405,15 +403,13 @@ nav { display: flex; align-items: center; gap: 1.6rem; }
 .hero-btn svg { transition: transform var(--transition); }
 .hero-btn:hover svg { transform: translateX(4px); }
 
-/* Bottom badges */
+/* Bottom badges — standalone bar below hero */
 .hero-badges {
-  position: relative;
-  z-index: 1;
   display: flex;
   align-items: stretch;
-  background: rgba(6,15,26,.55);
-  backdrop-filter: blur(10px);
-  border-top: 1px solid rgba(255,255,255,.08);
+  background: var(--navy-dark);
+  border-top: 1px solid rgba(201,168,76,.2);
+  border-bottom: 1px solid rgba(255,255,255,.06);
   opacity: 0;
   animation: heroEnter .9s ease 1.6s forwards;
 }
