@@ -170,7 +170,7 @@ const TRANSLATIONS = {
   }
 };
 
-let currentLang = localStorage.getItem('lang') || 'en';
+let currentLang = localStorage.getItem('lang') || 'ja';
 
 function applyLang(lang) {
   currentLang = lang;
