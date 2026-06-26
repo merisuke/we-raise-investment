@@ -1,18 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>We Raise Investment LLC — Dubai Investment Management</title>
-  <meta name="description" content="We Raise Investment LLC is a Dubai-based licensed investment management firm. Fund management, direct investment, capital raising and portfolio advisory services.">
-  <meta property="og:title" content="We Raise Investment LLC">
-  <meta property="og:description" content="Elevating Capital, Empowering Growth. Dubai-based investment management.">
+  <title>We Raise — AI Trading Bot System</title>
+  <meta name="description" content="We RaiseのAIトレーディングボットは、レジーム切り替え型AIエンジンで市場環境を自動判別し、24時間自動で資産を運用します。">
+  <meta property="og:title" content="We Raise — AI Trading Bot System">
+  <meta property="og:description" content="AIが市場を読む。ボットが動く。あなたの資産が育つ。">
   <meta property="og:type" content="website">
   <link rel="icon" href="img/favicon-w-navy.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Montserrat:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* ── Regime badges ── */
+    .regime-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      margin-top: 1rem;
+    }
+    .regime-tag {
+      padding: .3rem .9rem;
+      border: 1px solid var(--navy);
+      border-radius: 2rem;
+      font-size: .75rem;
+      font-family: 'Montserrat', sans-serif;
+      color: var(--navy);
+      letter-spacing: .04em;
+    }
+    .feature-lightning {
+      color: var(--gold);
+      margin-right: .3rem;
+    }
+  </style>
 </head>
 <body>
 
@@ -20,19 +42,18 @@
 <header id="header">
   <div class="container header-inner">
     <a href="/" class="logo">
-      <img src="img/logo.png" alt="We Raise Investment">
+      <img src="img/logo.png" alt="We Raise">
     </a>
     <nav>
-      <a href="#about"      class="nav-link" data-i18n="nav.aboutus">ABOUT US</a>
-      <a href="#philosophy" class="nav-link" data-i18n="nav.strategy">INVESTMENT STRATEGY</a>
-      <a href="#services"   class="nav-link" data-i18n="nav.focus">FOCUS AREAS</a>
-      <a href="#numbers"    class="nav-link" data-i18n="nav.portfolio">PORTFOLIO</a>
+      <a href="#technology" class="nav-link" data-i18n="nav.technology">TECHNOLOGY</a>
+      <a href="#features"   class="nav-link" data-i18n="nav.features">FEATURES</a>
+      <a href="#numbers"    class="nav-link" data-i18n="nav.performance">PERFORMANCE</a>
+      <a href="#team"       class="nav-link" data-i18n="nav.team">TEAM</a>
       <a href="#contact"    class="nav-link" data-i18n="nav.contact">CONTACT</a>
-      <a href="#" class="btn-investor" data-i18n="nav.login">INVESTOR LOGIN</a>
       <div class="lang-toggle">
-        <button class="lang-btn" data-lang="en"><span>EN</span></button>
-        <span style="color:rgba(255,255,255,.3);font-size:.6rem;">|</span>
         <button class="lang-btn" data-lang="ja"><span>JA</span></button>
+        <span style="color:rgba(255,255,255,.3);font-size:.6rem;">|</span>
+        <button class="lang-btn" data-lang="en"><span>EN</span></button>
       </div>
     </nav>
     <button class="hamburger" aria-label="Menu">
@@ -44,16 +65,15 @@
 <!-- Mobile nav -->
 <div class="mobile-nav">
   <button class="mobile-nav-close" aria-label="Close">✕</button>
-  <a href="#about"      class="nav-link" data-i18n="nav.aboutus">ABOUT US</a>
-  <a href="#philosophy" class="nav-link" data-i18n="nav.strategy">INVESTMENT STRATEGY</a>
-  <a href="#services"   class="nav-link" data-i18n="nav.focus">FOCUS AREAS</a>
-  <a href="#numbers"    class="nav-link" data-i18n="nav.portfolio">PORTFOLIO</a>
+  <a href="#technology" class="nav-link" data-i18n="nav.technology">TECHNOLOGY</a>
+  <a href="#features"   class="nav-link" data-i18n="nav.features">FEATURES</a>
+  <a href="#numbers"    class="nav-link" data-i18n="nav.performance">PERFORMANCE</a>
+  <a href="#team"       class="nav-link" data-i18n="nav.team">TEAM</a>
   <a href="#contact"    class="nav-link" data-i18n="nav.contact">CONTACT</a>
-  <a href="#" class="nav-link" data-i18n="nav.login">INVESTOR LOGIN</a>
   <div class="lang-toggle" style="margin-top:1rem;">
-    <button class="lang-btn" data-lang="en"><span>EN</span></button>
-    <span style="color:rgba(255,255,255,.3);">|</span>
     <button class="lang-btn" data-lang="ja"><span>JA</span></button>
+    <span style="color:rgba(255,255,255,.3);">|</span>
+    <button class="lang-btn" data-lang="en"><span>EN</span></button>
   </div>
 </div>
 
@@ -64,116 +84,126 @@
 
   <div class="container hero-container">
     <div class="hero-content">
-      <img src="img/hero-title.png" alt="We Raise Investment" class="hero-title-img">
+      <img src="img/hero-title.png" alt="We Raise" class="hero-title-img">
       <span class="hero-sep"></span>
-      <p class="hero-tagline" data-i18n="hero.tagline">FUELING AMBITION. BUILDING VALUE.<br>FROM DUBAI TO THE WORLD.</p>
-      <p class="hero-desc" data-i18n="hero.desc">We Raise Investmentは、ドバイを拠点とする投資ファンドです。グローバルな視点とローカルの知見を活かし、未来を創る企業と共に持続的な価値を創出します。</p>
-      <a href="#about" class="hero-btn" data-i18n="hero.btn">DISCOVER MORE
+      <p class="hero-tagline" data-i18n="hero.tagline">AI TRADING. AUTOMATED PRECISION.<br>MAXIMIZED RETURNS.</p>
+      <p class="hero-desc" data-i18n="hero.desc">We RaiseのAIトレーディングボットは、レジーム切り替え型エンジンが市場環境をリアルタイムで判別し、最適な戦略で24時間自動売買を行います。感情に左右されない、データドリブンなトレードを実現。</p>
+      <a href="#technology" class="hero-btn" data-i18n="hero.btn">DISCOVER MORE
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
       </a>
     </div>
   </div>
-
 </section>
 
-<!-- Bottom badges (outside hero so they don't overlap the photo) -->
+<!-- Bottom badges -->
 <div class="hero-badges">
   <div class="hero-badge-item">
     <div class="hero-badge-icon">
-      <svg viewBox="0 0 24 24" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+      <svg viewBox="0 0 24 24" stroke-width="1.5" fill="none" stroke="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
     </div>
-    <span class="hero-badge-en" data-i18n="badge.1.en">GLOBAL PERSPECTIVE</span>
-    <span class="hero-badge-ja" data-i18n="badge.1.ja">世界を見据えた投資</span>
+    <span class="hero-badge-en" data-i18n="badge.1.en">REGIME-SWITCHING AI</span>
+    <span class="hero-badge-ja" data-i18n="badge.1.ja">マーケット適応型AI</span>
   </div>
   <div class="hero-badge-divider"></div>
   <div class="hero-badge-item">
     <div class="hero-badge-icon">
-      <svg viewBox="0 0 24 24" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      <svg viewBox="0 0 24 24" stroke-width="1.5" fill="none" stroke="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
     </div>
-    <span class="hero-badge-en" data-i18n="badge.2.en">DUBAI BASED</span>
-    <span class="hero-badge-ja" data-i18n="badge.2.ja">ドバイ発のグローバルファンド</span>
+    <span class="hero-badge-en" data-i18n="badge.2.en">AUTO RISK MANAGEMENT</span>
+    <span class="hero-badge-ja" data-i18n="badge.2.ja">自動リスク管理</span>
   </div>
   <div class="hero-badge-divider"></div>
   <div class="hero-badge-item">
     <div class="hero-badge-icon">
-      <svg viewBox="0 0 24 24" stroke-width="1.5"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+      <svg viewBox="0 0 24 24" stroke-width="1.5" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
     </div>
-    <span class="hero-badge-en" data-i18n="badge.3.en">LONG-TERM VALUE</span>
-    <span class="hero-badge-ja" data-i18n="badge.3.ja">長期的な価値創出</span>
+    <span class="hero-badge-en" data-i18n="badge.3.en">24/7 AUTOMATED</span>
+    <span class="hero-badge-ja" data-i18n="badge.3.ja">24時間自動売買</span>
   </div>
 </div>
 
-<!-- ══ PHILOSOPHY ══ -->
-<section id="philosophy" class="section">
+<!-- ══ TECHNOLOGY ══ -->
+<section id="technology" class="section">
   <div class="container">
     <div class="reveal">
-      <span class="section-label" data-i18n="phil.label">Our Foundation</span>
-      <h2 class="section-title" data-i18n="phil.title">Investment Philosophy</h2>
+      <span class="section-label" data-i18n="tech.label">Our Core</span>
+      <h2 class="section-title" data-i18n="tech.title">Technology</h2>
       <div class="divider"></div>
-      <p class="section-desc" data-i18n="phil.desc">Built on three decades of collective expertise, our philosophy guides every capital decision we make.</p>
+      <p class="section-desc" data-i18n="tech.desc">AIと精緻なリスク管理ロジックを組み合わせた、次世代の自動売買システム。市場環境が変わっても、Botは最適解を選び続けます。</p>
     </div>
     <div class="philosophy-grid">
       <div class="philosophy-card reveal reveal-delay-1">
         <div class="card-number">01</div>
-        <h3 class="card-title" data-i18n="phil.1.title">Disciplined Strategy</h3>
-        <p class="card-desc" data-i18n="phil.1.desc">Rigorous due diligence and systematic risk management underpin every investment we pursue.</p>
+        <h3 class="card-title" data-i18n="tech.1.title">Regime-Switching AI</h3>
+        <p class="card-desc" data-i18n="tech.1.desc">膨大なデータを1秒単位で解析し、Bull・Bear・Range・Crashの4つの市場環境を自動判別。相場の局面に応じた戦略へリアルタイムで切り替えます。</p>
       </div>
       <div class="philosophy-card reveal reveal-delay-2">
         <div class="card-number">02</div>
-        <h3 class="card-title" data-i18n="phil.2.title">Long-Term Vision</h3>
-        <p class="card-desc" data-i18n="phil.2.desc">We look beyond short-term volatility to identify and capture compounding value over time.</p>
+        <h3 class="card-title" data-i18n="tech.2.title">Precision Risk Control</h3>
+        <p class="card-desc" data-i18n="tech.2.desc">損切りは自動実行。リスクリワードレシオ1:1.45を基本設計とし、50%以上の勝率で着実に利益が積み上がります。利益が出ている局面ではトレイリングストップで最大限に伸ばします。</p>
       </div>
       <div class="philosophy-card reveal reveal-delay-3">
         <div class="card-number">03</div>
-        <h3 class="card-title" data-i18n="phil.3.title">Trusted Partnerships</h3>
-        <p class="card-desc" data-i18n="phil.3.desc">Transparent communication and aligned interests define our relationships with every investor.</p>
+        <h3 class="card-title" data-i18n="tech.3.title">Full Transparency</h3>
+        <p class="card-desc" data-i18n="tech.3.desc">AIサポートセンターがトレード根拠を即時回答。毎日届く日次レポートには取引結果・市場動向・今後の予測を掲載し、ユーザーの学習と信頼を支えます。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══ SERVICES ══ -->
-<section id="services" class="section">
+<!-- ══ FEATURES ══ -->
+<section id="features" class="section">
   <div class="container">
     <div class="services-header reveal">
-      <span class="section-label" data-i18n="svc.label">What We Do</span>
-      <h2 class="section-title" data-i18n="svc.title">Investment Services</h2>
+      <span class="section-label" data-i18n="feat.label">What Sets Us Apart</span>
+      <h2 class="section-title" data-i18n="feat.title">Key Features</h2>
       <div class="divider"></div>
-      <p class="section-desc" data-i18n="svc.desc">A comprehensive suite of investment solutions designed for sophisticated investors seeking superior risk-adjusted returns.</p>
+      <p class="section-desc" data-i18n="feat.desc">4つのコア機能が連携し、あらゆる相場環境で安定したパフォーマンスを発揮します。</p>
     </div>
     <div class="services-grid">
-      <!-- Fund Management -->
+
+      <!-- Regime-Switching AI Engine -->
       <div class="service-card reveal reveal-delay-1">
         <div class="service-icon">
-          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M2 20h20v2H2v-2zm2-8h2v7H4v-7zm5-4h2v11H9V8zm5 6h2v5h-2v-5zm5-9h2v14h-2V5z"/></svg>
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
         </div>
-        <h3 class="service-title" data-i18n="svc.1.title">Fund Management</h3>
-        <p class="service-desc" data-i18n="svc.1.desc">Actively managed portfolios across equities, fixed income, and alternative assets with dynamic allocation strategies.</p>
+        <h3 class="service-title" data-i18n="feat.1.title"><span class="feature-lightning">⚡</span>レジーム切り替え型AIエンジン</h3>
+        <p class="service-desc" data-i18n="feat.1.desc">膨大なデータを1秒単位で解析し、4つの市場環境を自動判別して戦略を切り替えます。</p>
+        <div class="regime-tags">
+          <span class="regime-tag">Bull（強気）</span>
+          <span class="regime-tag">Bear（弱気）</span>
+          <span class="regime-tag">Range（横ばい）</span>
+          <span class="regime-tag">Crash（暴落）</span>
+        </div>
       </div>
-      <!-- Direct Investment -->
+
+      <!-- Risk Management -->
       <div class="service-card reveal reveal-delay-2">
         <div class="service-icon">
-          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         </div>
-        <h3 class="service-title" data-i18n="svc.2.title">Direct Investment</h3>
-        <p class="service-desc" data-i18n="svc.2.desc">Strategic co-investment opportunities in high-growth private companies across MENA, Asia, and global markets.</p>
+        <h3 class="service-title" data-i18n="feat.2.title">自動リスク管理</h3>
+        <p class="service-desc" data-i18n="feat.2.desc">損切りは自動実行。リスクリワードレシオ1:1.45を基本とし、50%以上の勝率で利益が積み上がる設計。利益局面ではシグナルの強さに応じてトレイリングストップが自動発動し、利益を最大限に伸ばします。</p>
       </div>
-      <!-- Capital Raising -->
+
+      <!-- AI Support Center -->
       <div class="service-card reveal reveal-delay-3">
         <div class="service-icon">
-          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg>
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
         </div>
-        <h3 class="service-title" data-i18n="svc.3.title">Capital Raising</h3>
-        <p class="service-desc" data-i18n="svc.3.desc">End-to-end fundraising advisory connecting innovative businesses with the right institutional and HNW capital.</p>
+        <h3 class="service-title" data-i18n="feat.3.title">AIサポートセンター</h3>
+        <p class="service-desc" data-i18n="feat.3.desc">「なぜこの取引が行われたのか」— ユーザーが疑問を投げかけると、AIがエントリー根拠を自動で回答。トレード内容を深く理解できる透明性の高いサポートを提供します。</p>
       </div>
-      <!-- Portfolio Advisory -->
+
+      <!-- Daily Report -->
       <div class="service-card reveal reveal-delay-4">
         <div class="service-icon">
-          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
         </div>
-        <h3 class="service-title" data-i18n="svc.4.title">Portfolio Advisory</h3>
-        <p class="service-desc" data-i18n="svc.4.desc">Bespoke wealth structuring and portfolio optimisation for family offices and institutional investors.</p>
+        <h3 class="service-title" data-i18n="feat.4.title">日次レポート</h3>
+        <p class="service-desc" data-i18n="feat.4.desc">その日の取引結果とともに、関連する社会情勢・今後の市場予測を毎日配信。顧客満足度と学習意欲の向上を支え、ユーザーが市場を深く理解する力を育てます。</p>
       </div>
+
     </div>
   </div>
 </section>
@@ -182,26 +212,26 @@
 <section id="numbers">
   <div class="container">
     <div class="text-center reveal" style="margin-bottom:4rem;">
-      <span class="section-label" style="color:var(--gold);" data-i18n="num.label">Track Record</span>
+      <span class="section-label" style="color:var(--gold);" data-i18n="num.label">System Specs</span>
       <h2 style="color:var(--white); margin-top:.5rem;" data-i18n="num.title">Performance by Numbers</h2>
       <div class="divider divider--center"></div>
     </div>
     <div class="numbers-inner">
       <div class="stat-item reveal reveal-delay-1">
-        <div class="stat-number" data-target="2.4" data-suffix="B+">2.4B+</div>
-        <div class="stat-label" data-i18n="num.1.label">Assets Under Management</div>
+        <div class="stat-number" data-target="4" data-suffix="">4</div>
+        <div class="stat-label" data-i18n="num.1.label">Market Regimes<br>相場環境を自動判別</div>
       </div>
       <div class="stat-item reveal reveal-delay-2">
-        <div class="stat-number" data-target="48" data-suffix="+">48+</div>
-        <div class="stat-label" data-i18n="num.2.label">Portfolio Companies</div>
+        <div class="stat-number" data-target="1.45" data-suffix="x">1.45x</div>
+        <div class="stat-label" data-i18n="num.2.label">Risk-Reward Ratio<br>基本リスクリワード比</div>
       </div>
       <div class="stat-item reveal reveal-delay-3">
-        <div class="stat-number" data-target="15" data-suffix="+">15+</div>
-        <div class="stat-label" data-i18n="num.3.label">Years of Experience</div>
+        <div class="stat-number" data-target="50" data-suffix="%+">50%+</div>
+        <div class="stat-label" data-i18n="num.3.label">Win Rate Design<br>設計上の勝率</div>
       </div>
       <div class="stat-item reveal reveal-delay-4">
-        <div class="stat-number" data-target="20" data-suffix="+">20+</div>
-        <div class="stat-label" data-i18n="num.4.label">Markets Covered</div>
+        <div class="stat-number" data-target="24" data-suffix="/7">24/7</div>
+        <div class="stat-label" data-i18n="num.4.label">Automated Trading<br>完全自動売買</div>
       </div>
     </div>
   </div>
@@ -293,22 +323,22 @@
   <div class="container">
     <div class="about-grid">
       <div class="about-image-wrap reveal">
-        <img src="img/about.svg" alt="We Raise Investment — Dubai">
+        <img src="img/about.svg" alt="We Raise">
         <div class="about-badge">
-          <strong>2010</strong>
+          <strong>2024</strong>
           <span data-i18n="about.badge">Since</span>
         </div>
       </div>
       <div class="reveal reveal-delay-2">
         <span class="section-label" data-i18n="about.label">Who We Are</span>
-        <h2 class="section-title" data-i18n="about.title">About We Raise Investment</h2>
+        <h2 class="section-title" data-i18n="about.title">About We Raise</h2>
         <div class="divider"></div>
-        <p class="section-desc" data-i18n="about.desc">Founded in Dubai International Financial Centre, We Raise Investment LLC operates as a licensed investment management firm under the regulatory framework of the Dubai Financial Services Authority (DFSA).</p>
+        <p class="section-desc" data-i18n="about.desc">We Raiseは、AIを活用したトレーディングボットシステムの開発・提供を行う会社です。感情に左右されないデータドリブンなトレードを実現し、誰もが高度な自動売買を利用できる環境を提供します。</p>
         <ul class="about-list">
-          <li data-i18n="about.li1">Licensed investment management firm — Dubai Free Zone</li>
-          <li data-i18n="about.li2">Global network across UAE, Asia, Europe and Americas</li>
-          <li data-i18n="about.li3">Dedicated to high-net-worth and institutional investors</li>
-          <li data-i18n="about.li4">ESG-integrated investment framework</li>
+          <li data-i18n="about.li1">レジーム切り替え型AIエンジン搭載</li>
+          <li data-i18n="about.li2">自動リスク管理・トレイリングストップ対応</li>
+          <li data-i18n="about.li3">AIサポートセンターによる透明性の高いサービス</li>
+          <li data-i18n="about.li4">日次レポートで市場理解をサポート</li>
         </ul>
         <div class="btn-group">
           <a href="company/" class="btn btn-primary" data-i18n="about.btn">Company Profile</a>
@@ -325,51 +355,47 @@
       <span class="section-label" data-i18n="contact.label">Get In Touch</span>
       <h2 class="section-title" data-i18n="contact.title">Contact Us</h2>
       <div class="divider divider--center"></div>
-      <p class="section-desc" data-i18n="contact.desc">Ready to explore opportunities? Our team is available to discuss your investment objectives.</p>
+      <p class="section-desc" data-i18n="contact.desc">ボットシステムのご導入やご質問は、お気軽にお問い合わせください。</p>
     </div>
     <div class="contact-grid">
       <div class="contact-info reveal reveal-delay-1">
         <h3 data-i18n="contact.h3">Our Office</h3>
         <div class="contact-detail">
           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-          <p><strong>We Raise Investment LLC</strong><span data-i18n="contact.addr">Dubai International Financial Centre<br>Dubai, United Arab Emirates</span></p>
+          <p><strong>We Raise</strong><span data-i18n="contact.addr">Dubai, United Arab Emirates</span></p>
         </div>
         <div class="contact-detail">
           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
-          <p><strong>Email</strong><span data-i18n="contact.email">info@weraiseinvestment.com</span></p>
-        </div>
-        <div class="contact-detail">
-          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-          <p><strong>Phone</strong><span data-i18n="contact.phone">+971 4 XXX XXXX</span></p>
+          <p><strong>Email</strong><span data-i18n="contact.email">info@weraise.com</span></p>
         </div>
       </div>
       <div class="reveal reveal-delay-2">
         <form class="contact-form" id="contactForm">
           <div class="form-row">
             <div class="form-group">
-              <label data-i18n="form.name">Full Name</label>
-              <input type="text" name="name" data-i18n="form.name" placeholder="Full Name" required>
+              <label data-i18n="form.name">お名前</label>
+              <input type="text" name="name" data-i18n="form.name.ph" placeholder="お名前" required>
             </div>
             <div class="form-group">
-              <label data-i18n="form.email">Email Address</label>
-              <input type="email" name="email" data-i18n="form.email" placeholder="Email Address" required>
+              <label data-i18n="form.email">メールアドレス</label>
+              <input type="email" name="email" data-i18n="form.email.ph" placeholder="メールアドレス" required>
             </div>
           </div>
           <div class="form-group">
-            <label data-i18n="form.inquiry">Inquiry Type</label>
+            <label data-i18n="form.inquiry">お問い合わせ種別</label>
             <select name="inquiry">
-              <option value="" data-i18n="form.opt0">Select inquiry type</option>
-              <option value="fund" data-i18n="form.opt1">Fund Investment</option>
-              <option value="capital" data-i18n="form.opt2">Capital Raising</option>
-              <option value="advisory" data-i18n="form.opt3">Portfolio Advisory</option>
-              <option value="general" data-i18n="form.opt4">General Inquiry</option>
+              <option value="" data-i18n="form.opt0">種別を選択</option>
+              <option value="bot" data-i18n="form.opt1">ボットシステムのご相談</option>
+              <option value="support" data-i18n="form.opt2">テクニカルサポート</option>
+              <option value="partner" data-i18n="form.opt3">パートナーシップ</option>
+              <option value="general" data-i18n="form.opt4">その他</option>
             </select>
           </div>
           <div class="form-group">
-            <label data-i18n="form.message">Message</label>
-            <textarea name="message" rows="5" placeholder="Message" data-i18n="form.message"></textarea>
+            <label data-i18n="form.message">メッセージ</label>
+            <textarea name="message" rows="5" placeholder="メッセージ" data-i18n="form.message.ph"></textarea>
           </div>
-          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;" data-i18n="form.submit">Send Message</button>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;" data-i18n="form.submit">送信する</button>
         </form>
       </div>
     </div>
@@ -380,13 +406,13 @@
 <footer id="footer">
   <div class="container footer-inner">
     <a href="/" class="logo">
-      <img src="img/logo.png" alt="We Raise Investment">
+      <img src="img/logo.png" alt="We Raise">
     </a>
     <div class="footer-links">
       <a href="company/" data-i18n="nav.company">Company</a>
       <a href="privacy/">Privacy Policy</a>
     </div>
-    <p class="footer-copy" data-i18n="footer.copy">© 2025 We Raise Investment LLC. All rights reserved.</p>
+    <p class="footer-copy" data-i18n="footer.copy">© 2025 We Raise. All rights reserved.</p>
   </div>
 </footer>
 
