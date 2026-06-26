@@ -515,7 +515,7 @@ nav { display: flex; align-items: center; gap: 1.6rem; }
 .card-desc { color: var(--gray-700); font-size: 1rem; }
 
 /* ── Services ── */
-#services { background: var(--navy); }
+#services, #features { background: var(--navy); }
 .services-header { color: var(--white); }
 .services-header .section-label { color: var(--gold); }
 .services-header .section-desc { color: rgba(255,255,255,.65); }
